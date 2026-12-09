@@ -17,6 +17,9 @@ Motion Clerk is a browser tool for game makers and 3D artists. Upload a finished
 - [Automatic face rig in the browser](https://youtube.com/shorts/VT7-rTHxJjk)
 - More on [YouTube](https://www.youtube.com/@motionclerkcom)
 
+### Play
+[Motion Clerk Arcade](https://arcade.motionclerk.com): free browser games where you play as your own 3D character. [Red Light, Green Light](https://arcade.motionclerk.com/red-light/), [Backyard Bird Bomb](https://arcade.motionclerk.com/bird-bomb/) and [Black Friday Brawl](https://arcade.motionclerk.com/black-friday/).
+
 ### Honest limits
 - Face bones don't export yet.
 - No tester has confirmed a full engine import yet. We only claim a path once a tester has filed it working.
