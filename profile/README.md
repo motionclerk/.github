@@ -11,6 +11,12 @@ Motion Clerk is a browser tool for game makers and 3D artists. Upload a finished
 - **Control Freak**: keyframe and constraint editor. Redo part of a take, extend it, or fill in the move between two poses.
 - **Export**: animated GLB.
 
+### See it move
+- [Tell your characters what to do](https://youtu.be/vFtgCFZkbhk)
+- [Text to motion on Ginger](https://youtu.be/boRd-jvaS1U)
+- [Automatic face rig in the browser](https://youtube.com/shorts/VT7-rTHxJjk)
+- More on [YouTube](https://www.youtube.com/@motionclerkcom)
+
 ### Honest limits
 - Face bones don't export yet.
 - No tester has confirmed a full engine import yet. We only claim a path once a tester has filed it working.
